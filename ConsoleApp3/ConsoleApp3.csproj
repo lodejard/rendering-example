@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <PackageReference Include="JmesPath.Net" Version="1.0.125" />
-    <PackageReference Include="YamlDotNet" Version="8.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
